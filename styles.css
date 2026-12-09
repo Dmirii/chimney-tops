@@ -69,17 +69,13 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
 
 .portrait-wrap { margin: 0 auto; max-width: 425px; padding: 0 24px 29px 0; position: relative; width: 100%; }
 .portrait-frame { aspect-ratio: .84; background: #d6c9b8; border-radius: 6px 6px 48% 6px; isolation: isolate; overflow: hidden; position: relative; }
-.portrait-texture { background: radial-gradient(circle at 71% 20%, rgb(255 245 225 / 35%) 0 7%, transparent 7.5%), radial-gradient(circle at 24% 79%, rgb(35 40 33 / 12%) 0 1px, transparent 1.7px); background-size: auto, 13px 13px; inset: 0; opacity: .55; position: absolute; z-index: -1; }
-.portrait-frame::before { border: 1px solid rgb(255 255 255 / 38%); border-radius: 50%; content: ''; height: 80%; left: 11%; position: absolute; top: 9%; width: 78%; }
-.portrait-frame::after { background: linear-gradient(150deg, #bf7653, #7a4a38 74%); border-radius: 50% 50% 0 0; bottom: -18%; content: ''; height: 58%; left: 13%; position: absolute; width: 75%; z-index: -1; }
-.portrait-placeholder { align-items: center; color: #f1d9bf; display: flex; inset: 0; justify-content: center; position: absolute; }
-.portrait-initial { font-family: var(--display); font-size: clamp(180px, 28vw, 330px); font-style: italic; line-height: .8; opacity: .77; padding-bottom: 25px; }
-.portrait-flame { bottom: 14%; color: #302f28; height: 105px; opacity: .85; position: absolute; right: 11%; transform: rotate(6deg); width: 82px; }
-.portrait-label { align-items: center; background: rgb(255 253 248 / 91%); border-radius: 99px; display: flex; font-size: 9px; font-weight: 700; gap: 8px; left: 18px; letter-spacing: .04em; padding: 10px 13px; position: absolute; top: 18px; }
+.portrait-photo { height: 100%; inset: 0; object-fit: cover; object-position: 54% center; position: absolute; width: 100%; z-index: 0; }
+.portrait-frame::after { background: linear-gradient(180deg, rgb(25 28 24 / 12%) 0%, transparent 38%, rgb(25 28 24 / 70%) 100%); content: ''; inset: 0; pointer-events: none; position: absolute; z-index: 1; }
+.portrait-label { align-items: center; background: rgb(255 253 248 / 94%); border-radius: 99px; display: flex; font-size: 8px; font-weight: 800; gap: 8px; left: 18px; letter-spacing: .08em; padding: 10px 13px; position: absolute; top: 18px; z-index: 2; }
 .label-dot { background: var(--clay); border-radius: 50%; height: 6px; width: 6px; }
-.portrait-caption { bottom: 18px; color: #fff7e9; display: flex; flex-direction: column; gap: 4px; left: 19px; position: absolute; text-shadow: 0 1px 8px rgb(0 0 0 / 25%); }
+.portrait-caption { bottom: 18px; color: #fff7e9; display: flex; flex-direction: column; gap: 4px; left: 19px; position: absolute; text-shadow: 0 1px 8px rgb(0 0 0 / 25%); z-index: 2; }
 .portrait-caption span { font-size: 12px; font-weight: 750; }
-.portrait-caption small { font-size: 9px; opacity: .85; }
+.portrait-caption small { font-size: 9px; opacity: .95; }
 .experience-stamp { align-items: center; background: var(--ink); border: 5px solid var(--paper); border-radius: 50%; bottom: 0; color: var(--white); display: flex; gap: 7px; height: 90px; justify-content: center; left: -24px; position: absolute; transform: rotate(-7deg); width: 90px; }
 .experience-stamp strong { color: #e2ac81; font-family: var(--display); font-size: 35px; font-weight: 400; letter-spacing: -.08em; }
 .experience-stamp span { font-size: 8px; font-weight: 750; letter-spacing: .08em; line-height: 1.45; }
@@ -218,8 +214,6 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
   .hero-proof > span:last-child { font-size: 9px; }
   .portrait-wrap { margin-left: 13px; max-width: 400px; padding: 0 20px 24px 0; width: calc(100% - 22px); }
   .portrait-frame { aspect-ratio: 1.03; border-bottom-right-radius: 42%; }
-  .portrait-initial { font-size: min(61vw, 270px); }
-  .portrait-flame { bottom: 13%; height: 85px; right: 11%; width: 68px; }
   .portrait-label { left: 13px; top: 13px; }
   .portrait-caption { bottom: 14px; left: 14px; }
   .portrait-caption span { font-size: 11px; }
