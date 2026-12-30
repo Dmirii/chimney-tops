@@ -607,30 +607,48 @@
         <div class="video-grid">
           <article class="video-card">
             <div class="video-frame">
-              <video controls playsinline preload="none" poster="assets/videos/video-stove-fire.webp" aria-label="Видеообзор печи с горящей топкой">
+              <video id="stove-fire-video" controls playsinline preload="none" poster="assets/videos/video-stove-fire.webp" aria-label="Видеообзор печи с горящей топкой">
                 <source src="assets/videos/stove-fire.mp4" type="video/mp4">
                 Ваш браузер не поддерживает видео. <a href="assets/videos/stove-fire.mp4">Открыть ролик</a>.
               </video>
+              <button class="video-play-button" type="button" aria-label="Воспроизвести видео: Печь с горящей топкой" aria-controls="stove-fire-video">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4.4c0-.8.9-1.3 1.6-.8l7.1 5.2a1.5 1.5 0 0 1 0 2.4l-7.1 5.2A1 1 0 0 1 7 15.6V4.4Z" fill="currentColor"/></svg>
+              </button>
+              <div class="video-error" role="status" hidden>
+                Не удалось запустить ролик. <a href="assets/videos/stove-fire.mp4">Открыть видео отдельно</a>.
+              </div>
             </div>
-            <div class="video-copy"><span class="video-duration">00:41</span><h3>Печь с горящей топкой</h3><p>Обзор печи и дымохода в деревянном помещении.</p></div>
+            <div class="video-copy"><span class="video-duration">00:41</span><h3>Печь с горящей топкой</h3><p>Обзор печи и дымохода в деревянном помещении.</p><a class="video-open-link" href="assets/videos/stove-fire.mp4">Открыть ролик отдельно <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="video-card">
             <div class="video-frame">
-              <video controls playsinline preload="none" poster="assets/videos/video-round-stove.webp" aria-label="Видеообзор круглой печи с облицовкой">
+              <video id="round-stove-video" controls playsinline preload="none" poster="assets/videos/video-round-stove.webp" aria-label="Видеообзор круглой печи с облицовкой">
                 <source src="assets/videos/round-stove.mp4" type="video/mp4">
                 Ваш браузер не поддерживает видео. <a href="assets/videos/round-stove.mp4">Открыть ролик</a>.
               </video>
+              <button class="video-play-button" type="button" aria-label="Воспроизвести видео: Печь с облицовкой" aria-controls="round-stove-video">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4.4c0-.8.9-1.3 1.6-.8l7.1 5.2a1.5 1.5 0 0 1 0 2.4l-7.1 5.2A1 1 0 0 1 7 15.6V4.4Z" fill="currentColor"/></svg>
+              </button>
+              <div class="video-error" role="status" hidden>
+                Не удалось запустить ролик. <a href="assets/videos/round-stove.mp4">Открыть видео отдельно</a>.
+              </div>
             </div>
-            <div class="video-copy"><span class="video-duration">01:01</span><h3>Печь с облицовкой</h3><p>Ролик с отдельного объекта; место съёмки не указано.</p></div>
+            <div class="video-copy"><span class="video-duration">01:01</span><h3>Печь с облицовкой</h3><p>Ролик с отдельного объекта; место съёмки не указано.</p><a class="video-open-link" href="assets/videos/round-stove.mp4">Открыть ролик отдельно <span aria-hidden="true">↗</span></a></div>
           </article>
           <article class="video-card">
             <div class="video-frame">
-              <video controls playsinline preload="none" poster="assets/videos/video-masonry.webp" aria-label="Видео фрагмента кладочных работ">
+              <video id="masonry-process-video" controls playsinline preload="none" poster="assets/videos/video-masonry.webp" aria-label="Видео фрагмента кладочных работ">
                 <source src="assets/videos/masonry-process.mp4" type="video/mp4">
                 Ваш браузер не поддерживает видео. <a href="assets/videos/masonry-process.mp4">Открыть ролик</a>.
               </video>
+              <button class="video-play-button" type="button" aria-label="Воспроизвести видео: Кладочные работы" aria-controls="masonry-process-video">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4.4c0-.8.9-1.3 1.6-.8l7.1 5.2a1.5 1.5 0 0 1 0 2.4l-7.1 5.2A1 1 0 0 1 7 15.6V4.4Z" fill="currentColor"/></svg>
+              </button>
+              <div class="video-error" role="status" hidden>
+                Не удалось запустить ролик. <a href="assets/videos/masonry-process.mp4">Открыть видео отдельно</a>.
+              </div>
             </div>
-            <div class="video-copy"><span class="video-duration">01:56</span><h3>Кладочные работы</h3><p>Фрагмент работы с раствором и кладочной основой.</p></div>
+            <div class="video-copy"><span class="video-duration">01:56</span><h3>Кладочные работы</h3><p>Фрагмент работы с раствором и кладочной основой.</p><a class="video-open-link" href="assets/videos/masonry-process.mp4">Открыть ролик отдельно <span aria-hidden="true">↗</span></a></div>
           </article>
         </div>
       </div>
@@ -723,6 +741,51 @@
     photoLightbox.addEventListener('close', () => {
       enlargedPhoto.removeAttribute('src');
       photoCaption.textContent = '';
+    });
+
+    document.querySelectorAll('.video-frame').forEach((frame) => {
+      const video = frame.querySelector('video');
+      const playButton = frame.querySelector('.video-play-button');
+      const errorMessage = frame.querySelector('.video-error');
+      if (!video || !playButton || !errorMessage || typeof video.play !== 'function') return;
+
+      frame.classList.add('video-frame-enhanced');
+      const playLabel = playButton.getAttribute('aria-label');
+
+      const showError = () => {
+        frame.classList.remove('is-playing');
+        frame.classList.add('has-error');
+        errorMessage.hidden = false;
+        playButton.setAttribute('aria-label', `Повторить запуск: ${video.getAttribute('aria-label')}`);
+      };
+      const showPausedControl = () => {
+        frame.classList.remove('is-playing');
+        if (!frame.classList.contains('has-error')) playButton.setAttribute('aria-label', playLabel);
+      };
+
+      video.addEventListener('play', () => {
+        frame.classList.add('is-playing');
+        frame.classList.remove('has-error');
+        errorMessage.hidden = true;
+        playButton.setAttribute('aria-label', `Воспроизведение: ${video.getAttribute('aria-label')}`);
+      });
+      video.addEventListener('pause', showPausedControl);
+      video.addEventListener('ended', showPausedControl);
+      video.addEventListener('error', showError);
+
+      playButton.addEventListener('click', async () => {
+        frame.classList.remove('has-error');
+        errorMessage.hidden = true;
+        playButton.disabled = true;
+        try {
+          const playRequest = video.play();
+          if (playRequest && typeof playRequest.then === 'function') await playRequest;
+        } catch {
+          showError();
+        } finally {
+          playButton.disabled = false;
+        }
+      });
     });
   </script>
 </body>
