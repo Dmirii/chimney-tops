@@ -602,7 +602,7 @@
             <div class="section-kicker"><span class="eyebrow-mark"></span> Видео с объектов</div>
             <h2>Работа<br><em>в движении.</em></h2>
           </div>
-          <p>Три ролика из предоставленной подборки. Нажмите на превью — видео откроется в плеере поверх страницы. Это разные объекты; местоположение не указано.</p>
+          <p>Нажмите на превью — видео откроется в плеере поверх страницы. Исходный звук роликов отключён. Это разные объекты; местоположение не указано.</p>
         </div>
         <div class="video-grid">
           <article class="video-card">
@@ -690,7 +690,7 @@
       <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
     <h2 class="video-lightbox-title" id="video-lightbox-title"></h2>
-    <video class="video-lightbox-player" controls autoplay playsinline preload="none"></video>
+    <video class="video-lightbox-player" controls autoplay muted playsinline preload="none"></video>
     <p class="video-lightbox-error" role="status" hidden>
       Не удалось воспроизвести ролик. <a class="video-lightbox-direct" href="#" target="_blank" rel="noopener">Открыть видео в отдельной вкладке</a>.
     </p>
@@ -715,6 +715,25 @@
       });
     });
 
+    const capturePagePosition = (trigger) => ({ x: window.scrollX, y: window.scrollY, trigger });
+    const restorePagePosition = (position) => {
+      if (!position) return;
+      window.requestAnimationFrame(() => {
+        try {
+          if (position.trigger?.isConnected) position.trigger.focus({ preventScroll: true });
+        } catch {
+          // Keep the scroll restoration working in older browsers that lack focus options.
+        }
+        const root = document.documentElement;
+        const previousScrollBehavior = root.style.scrollBehavior;
+        root.style.scrollBehavior = 'auto';
+        window.scrollTo(position.x, position.y);
+        root.style.scrollBehavior = previousScrollBehavior;
+      });
+    };
+
+    let photoReturnPoint = null;
+    let videoReturnPoint = null;
     const photoLightbox = document.querySelector('#photo-lightbox');
     const enlargedPhoto = photoLightbox.querySelector('.photo-lightbox-image');
     const photoCaption = photoLightbox.querySelector('.photo-lightbox-caption');
@@ -725,6 +744,7 @@
         if (typeof photoLightbox.showModal !== 'function') return;
 
         event.preventDefault();
+        photoReturnPoint = capturePagePosition(link);
         const thumbnail = link.querySelector('img');
         const projectName = link.closest('.project-card')?.querySelector('.project-copy h3')?.textContent.trim();
         const photoNumber = link.closest('figure')?.querySelector('figcaption')?.textContent.trim();
@@ -743,6 +763,9 @@
     photoLightbox.addEventListener('close', () => {
       enlargedPhoto.removeAttribute('src');
       photoCaption.textContent = '';
+      const returnPoint = photoReturnPoint;
+      photoReturnPoint = null;
+      restorePagePosition(returnPoint);
     });
 
     const videoLightbox = document.querySelector('#video-lightbox');
@@ -761,6 +784,7 @@
         if (typeof videoLightbox.showModal !== 'function') return;
 
         event.preventDefault();
+        videoReturnPoint = capturePagePosition(link);
         const card = link.closest('.video-card');
         const title = card?.querySelector('.video-copy h3')?.textContent.trim() || 'Видео';
         const poster = card?.querySelector('.video-launcher img')?.src || '';
@@ -768,6 +792,7 @@
         videoLightboxTitle.textContent = title;
         videoLightboxDirect.href = link.href;
         videoLightboxError.hidden = true;
+        videoLightboxPlayer.muted = true;
         videoLightboxPlayer.poster = poster;
         videoLightboxPlayer.src = link.href;
         videoLightbox.showModal();
@@ -797,6 +822,9 @@
       videoLightboxPlayer.load();
       videoLightboxTitle.textContent = '';
       videoLightboxError.hidden = true;
+      const returnPoint = videoReturnPoint;
+      videoReturnPoint = null;
+      restorePagePosition(returnPoint);
     });
   </script>
 </body>
