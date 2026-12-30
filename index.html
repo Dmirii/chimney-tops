@@ -717,21 +717,57 @@
       });
     });
 
-    const capturePagePosition = (trigger) => ({ x: window.scrollX, y: window.scrollY, trigger });
+    let pageScrollLock = null;
+    let scrollRestoreToken = 0;
+    const capturePagePosition = (trigger) => {
+      const anchor = trigger?.getBoundingClientRect();
+      return {
+        x: window.scrollX,
+        y: window.scrollY,
+        anchorLeft: anchor?.left ?? 0,
+        anchorTop: anchor?.top ?? 0,
+        trigger
+      };
+    };
+    const lockPageScroll = (position) => {
+      if (pageScrollLock) return;
+      scrollRestoreToken += 1;
+      const body = document.body;
+      pageScrollLock = { style: body.getAttribute('style') };
+      body.style.position = 'fixed';
+      body.style.top = `-${position.y}px`;
+      body.style.left = `-${position.x}px`;
+      body.style.width = '100%';
+      body.style.overflow = 'hidden';
+    };
     const restorePagePosition = (position) => {
       if (!position) return;
-      window.requestAnimationFrame(() => {
+      const restoreToken = ++scrollRestoreToken;
+      if (pageScrollLock) {
+        if (pageScrollLock.style === null) document.body.removeAttribute('style');
+        else document.body.setAttribute('style', pageScrollLock.style);
+        pageScrollLock = null;
+      }
+
+      const restore = () => {
+        if (restoreToken !== scrollRestoreToken) return;
         try {
           if (position.trigger?.isConnected) position.trigger.focus({ preventScroll: true });
         } catch {
-          // Keep the scroll restoration working in older browsers that lack focus options.
+          // Restore the anchor position below even in browsers without focus options.
         }
+        const anchor = position.trigger?.isConnected ? position.trigger.getBoundingClientRect() : null;
+        const targetX = anchor ? window.scrollX + anchor.left - position.anchorLeft : position.x;
+        const targetY = anchor ? window.scrollY + anchor.top - position.anchorTop : position.y;
         const root = document.documentElement;
         const previousScrollBehavior = root.style.scrollBehavior;
         root.style.scrollBehavior = 'auto';
-        window.scrollTo(position.x, position.y);
+        window.scrollTo(targetX, targetY);
         root.style.scrollBehavior = previousScrollBehavior;
-      });
+      };
+
+      restore();
+      window.requestAnimationFrame(() => window.requestAnimationFrame(restore));
     };
 
     let photoReturnPoint = null;
@@ -747,6 +783,7 @@
 
         event.preventDefault();
         photoReturnPoint = capturePagePosition(link);
+        lockPageScroll(photoReturnPoint);
         const thumbnail = link.querySelector('img');
         const projectName = link.closest('.project-card')?.querySelector('.project-copy h3')?.textContent.trim();
         const photoNumber = link.closest('figure')?.querySelector('figcaption')?.textContent.trim();
@@ -787,6 +824,7 @@
 
         event.preventDefault();
         videoReturnPoint = capturePagePosition(link);
+        lockPageScroll(videoReturnPoint);
         const card = link.closest('.video-card');
         const title = card?.querySelector('.video-copy h3')?.textContent.trim() || 'Видео';
         const poster = card?.querySelector('.video-launcher img')?.src || '';
