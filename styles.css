@@ -157,7 +157,7 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
 .project-photo-link:hover img { transform: scale(1.035); }
 .project-gallery figcaption { background: linear-gradient(180deg, transparent, rgb(24 27 23 / 76%)); bottom: 0; color: #fff; font-size: 8px; font-weight: 650; left: 0; padding: 19px 8px 7px; pointer-events: none; position: absolute; right: 0; }
 
-.photo-lightbox { background: #171a16; border: 0; border-radius: 6px; color: #fff; height: min(92vh, 900px); margin: auto; max-height: 92dvh; max-width: 96vw; overflow: hidden; padding: 0; position: relative; width: min(1200px, 96vw); }
+.photo-lightbox { background: #171a16; border: 0; border-radius: 6px; color: #fff; height: min(92vh, 900px); inset: 0; margin: auto; max-height: 92dvh; max-width: 96vw; overflow: hidden; padding: 0; position: fixed; width: min(1200px, 96vw); }
 .photo-lightbox::backdrop { background: rgb(17 20 17 / 88%); }
 .photo-lightbox-image { display: block; height: 100%; max-height: none; object-fit: contain; padding: 20px 20px 51px; width: 100%; }
 .photo-lightbox-close { align-items: center; background: rgb(37 41 35 / 88%); border: 1px solid rgb(255 255 255 / 38%); border-radius: 50%; color: #fff; cursor: pointer; display: flex; height: 44px; justify-content: center; padding: 0; position: absolute; right: 12px; top: 12px; width: 44px; z-index: 1; }
@@ -186,6 +186,15 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
 .video-open-link { align-items: center; color: var(--clay); display: inline-flex; font-size: 10px; font-weight: 750; gap: 6px; margin-top: 10px; }
 .video-open-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 .video-open-link span { font-size: 13px; }
+.video-lightbox { background: #121510; border: 0; border-radius: 6px; color: #fff; height: min(92vh, 900px); inset: 0; margin: auto; max-height: 92dvh; max-width: 96vw; overflow: hidden; padding: 0; position: fixed; width: min(1200px, 96vw); }
+.video-lightbox::backdrop { background: rgb(12 14 11 / 90%); }
+.video-lightbox-player { background: #050605; display: block; height: 100%; max-height: none; object-fit: contain; width: 100%; }
+.video-lightbox-title { color: #fff; font-family: var(--body); font-size: 13px; font-weight: 750; left: 20px; margin: 0; position: absolute; right: 72px; text-shadow: 0 1px 7px #000; top: 18px; z-index: 2; }
+.video-lightbox-close { align-items: center; background: rgb(37 41 35 / 90%); border: 1px solid rgb(255 255 255 / 45%); border-radius: 50%; color: #fff; cursor: pointer; display: flex; height: 44px; justify-content: center; padding: 0; position: absolute; right: 12px; top: 12px; width: 44px; z-index: 4; }
+.video-lightbox-close:hover { background: var(--clay); }
+.video-lightbox-close svg { height: 20px; width: 20px; }
+.video-lightbox-error:not([hidden]) { background: rgb(24 27 23 / 94%); border: 1px solid rgb(255 255 255 / 18%); border-radius: 5px; bottom: 56px; color: #fff; font-size: 11px; left: 14px; line-height: 1.5; padding: 12px; position: absolute; right: 14px; text-align: center; z-index: 3; }
+.video-lightbox-error a { color: #f1bd97; font-weight: 750; text-decoration: underline; text-underline-offset: 2px; }
 .video-duration { color: var(--clay); float: right; font-size: 8px; font-weight: 800; letter-spacing: .08em; margin-left: 8px; }
 .video-copy h3 { font-family: var(--display); font-size: clamp(19px, 2.2vw, 25px); font-weight: 400; letter-spacing: -.025em; line-height: 1.15; margin-bottom: 8px; }
 .video-copy p { color: var(--muted); font-size: 10px; line-height: 1.65; margin: 0; }
@@ -302,6 +311,10 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
   .photo-lightbox-image { padding: 16px 10px 48px; }
   .photo-lightbox-close { right: 9px; top: 9px; }
   .photo-lightbox-caption { bottom: 13px; font-size: 11px; left: 56px; right: 56px; }
+  .video-lightbox { border-radius: 0; height: min(90vh, 900px); max-height: 92dvh; max-width: 100vw; width: 100vw; }
+  .video-lightbox-title { font-size: 12px; left: 15px; top: 13px; }
+  .video-lightbox-close { right: 9px; top: 9px; }
+  .video-lightbox-error:not([hidden]) { bottom: 50px; font-size: 10px; left: 10px; right: 10px; }
   .video-section { padding-block: 72px; }
   .video-heading { align-items: flex-start; flex-direction: column; gap: 17px; margin-bottom: 25px; }
   .video-heading .section-kicker { margin-bottom: 17px; }
