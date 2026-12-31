@@ -158,7 +158,7 @@
         <div class="projects-layout">
           <div class="map-card">
             <div class="map-card-top"><span>САНКТ-ПЕТЕРБУРГ И ЛЕНОБЛАСТЬ</span><span class="demo-pill"><i></i> ПОЗИЦИИ УСЛОВНЫЕ</span></div>
-            <div class="map-stage" role="group" aria-label="Схематичная карта Ленинградской области с 14 условными отметками объектов; координаты уточняются">
+            <div class="map-stage" role="group" aria-label="Схематичная карта Ленинградской области с 15 условными отметками объектов; координаты уточняются">
               <svg class="region-map" viewBox="0 0 620 440" aria-hidden="true">
                 <rect width="620" height="440" rx="22" fill="#e5ebe2"/>
                 <path d="M0 0h207l19 28-10 20 16 18-25 15-34-7-18 19-34-4-12 21-39 1-17 24L0 130V0Z" fill="#d6e4e2"/>
@@ -188,6 +188,7 @@
               <a class="map-pin project-pin" href="#project-12" style="--pin-x:62%;--pin-y:48%" data-label="Объект 12" aria-label="Условная отметка объекта 12; точное место уточним позже"><span class="pin-dot" aria-hidden="true">12</span></a>
               <a class="map-pin project-pin" href="#project-13" style="--pin-x:66%;--pin-y:36%" data-label="Объект 13" aria-label="Условная отметка объекта 13; точное место уточним позже"><span class="pin-dot" aria-hidden="true">13</span></a>
               <a class="map-pin project-pin" href="#project-14" style="--pin-x:69%;--pin-y:58%" data-label="Объект 14" aria-label="Условная отметка объекта 14; точное место уточним позже"><span class="pin-dot" aria-hidden="true">14</span></a>
+              <a class="map-pin project-pin" href="#project-15" style="--pin-x:74%;--pin-y:42%" data-label="Объект 15" aria-label="Условная отметка объекта 15; точное место уточним позже"><span class="pin-dot" aria-hidden="true">15</span></a>
               <div class="map-compass" aria-hidden="true">С <span>↑</span></div>
             </div>
             <div class="map-caption"><span class="map-key"></span> Фотографии печей · места установки не указаны</div>
@@ -603,6 +604,21 @@
                 </figure>
               </div>
             </article>
+            <article class="project-card project-card-multi" id="project-15">
+              <div class="project-copy">
+                <div class="project-location">ФОТО ОБЪЕКТА · ПОЛОЖЕНИЕ УСЛОВНО</div>
+                <h3>Объект 15</h3>
+                <p>Серо-голубая облицовка, стеклянная топочная дверца и металлический дымоход; рядом кирпичная кладка и дрова.</p>
+              </div>
+              <div class="project-gallery" role="group" aria-label="1 фотография объекта 15">
+                <figure>
+                  <a class="project-photo-link" href="assets/work/object-15-01.webp" aria-label="Открыть фотографию 1 объекта 15">
+                    <img src="assets/work/object-15-01.webp" alt="Объект 15, фотография 1" loading="lazy" decoding="async">
+                  </a>
+                  <figcaption>Фото 1</figcaption>
+                </figure>
+              </div>
+            </article>
           </div>
         </div>
       </div>
@@ -615,7 +631,7 @@
             <div class="section-kicker"><span class="eyebrow-mark"></span> Видео с объектов</div>
             <h2>Работа<br><em>в движении.</em></h2>
           </div>
-          <p>Нажмите на превью — видео откроется в плеере поверх страницы. Исходный звук отключён. Это разные объекты; местоположение не указано.</p>
+          <p>Нажмите на превью — видео откроется в плеере поверх страницы. Исходная аудиодорожка удалена, добавлена тихая фоновая музыка. Места съёмки не указаны.</p>
         </div>
         <div class="video-grid">
           <article class="video-card">
@@ -692,7 +708,7 @@
       <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
     <h2 class="video-lightbox-title" id="video-lightbox-title"></h2>
-    <video class="video-lightbox-player" controls autoplay muted playsinline preload="none"></video>
+    <video class="video-lightbox-player" controls autoplay playsinline preload="none"></video>
     <p class="video-lightbox-error" role="status" hidden>
       Не удалось воспроизвести ролик. <a class="video-lightbox-direct" href="#" target="_blank" rel="noopener">Открыть видео в отдельной вкладке</a>.
     </p>
@@ -832,7 +848,7 @@
         videoLightboxTitle.textContent = title;
         videoLightboxDirect.href = link.href;
         videoLightboxError.hidden = true;
-        videoLightboxPlayer.muted = true;
+        videoLightboxPlayer.muted = false;
         videoLightboxPlayer.poster = poster;
         videoLightboxPlayer.src = link.href;
         videoLightbox.showModal();
