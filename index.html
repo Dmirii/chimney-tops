@@ -8,6 +8,17 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Печник Владимир — тепло дома, без компромиссов в безопасности">
   <meta property="og:description" content="Печи, камины и дымоходы. Санкт-Петербург и вся Ленинградская область. 15 лет опыта, договор и гарантия.">
+  <meta property="og:image" content="https://pechnikvladimir.ru/assets/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Печь с каменной облицовкой и горящей топкой; печи, камины и дымоходы из моего портфолио">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Печник Владимир — печи, камины и дымоходы">
+  <meta name="twitter:description" content="Печи и камины из моего портфолио. Санкт-Петербург и Ленинградская область.">
+  <meta name="twitter:image" content="https://pechnikvladimir.ru/assets/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Печь с каменной облицовкой и горящей топкой из моего портфолио">
   <meta property="og:url" content="https://pechnikvladimir.ru/">
   <link rel="canonical" href="https://pechnikvladimir.ru/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -80,9 +91,9 @@
 
       <div class="portrait-wrap">
         <div class="portrait-frame">
-          <img class="portrait-photo" src="assets/work/object-16-02.webp" alt="Чёрная цилиндрическая печь в интерьере">
+          <img class="portrait-photo" src="assets/work/object-15-01.webp" alt="Печь с серо-голубой облицовкой и огнём в топке" width="712" height="882" fetchpriority="high" decoding="async">
           <div class="portrait-label"><span class="label-dot"></span> ФОТО ОБЪЕКТА</div>
-          <div class="portrait-caption"><span>Печь с вертикальным дымоходом</span><small>Фотография выполненного объекта</small></div>
+          <div class="portrait-caption"><span>Печь с каменной облицовкой</span><small>Фото из моего портфолио</small></div>
         </div>
         <div class="experience-stamp"><strong>15</strong><span>ЛЕТ<br>ОПЫТА</span></div>
         <p class="portrait-side-note">ТЕПЛО<br>И<br>БЕЗОПАСНОСТЬ</p>
@@ -148,7 +159,7 @@
       <div class="page-shell">
         <div class="projects-heading">
           <div>
-            <div class="section-kicker"><span class="eyebrow-mark"></span> Наши работы</div>
+            <div class="section-kicker"><span class="eyebrow-mark"></span> Моё портфолио</div>
             <h2>Выполненные<br><em>объекты.</em></h2>
           </div>
           <p>Печи и камины из моего портфолио.</p>
@@ -157,7 +168,7 @@
         <div class="projects-layout">
           <div class="map-card">
             <div class="map-card-top"><span>САНКТ-ПЕТЕРБУРГ И ЛЕНОБЛАСТЬ</span><span class="map-count-pill"><i></i> 20 ОБЪЕКТОВ</span></div>
-            <div class="map-stage" role="group" aria-label="Схема Санкт-Петербурга и Ленинградской области с отметками объектов">
+            <div class="map-stage" role="group" aria-label="Условная схема Санкт-Петербурга и Ленинградской области. Точки ведут к карточкам, но их расположение не соответствует местам выполнения работ.">
               <svg class="region-map" viewBox="0 0 620 440" aria-hidden="true">
                 <rect width="620" height="440" rx="22" fill="#e5ebe2"/>
                 <path d="M0 0h207l19 28-10 20 16 18-25 15-34-7-18 19-34-4-12 21-39 1-17 24L0 130V0Z" fill="#d6e4e2"/>
@@ -195,7 +206,7 @@
               <a class="map-pin project-pin" href="#project-20" style="--pin-x:70%;--pin-y:72%" data-label="Объект 20" aria-label="Перейти к фото объекта 20"><span class="pin-dot" aria-hidden="true">20</span></a>
               <div class="map-compass" aria-hidden="true">С <span>↑</span></div>
             </div>
-            <div class="map-caption"><span class="map-key"></span> Фото объектов на карте</div>
+            <div class="map-caption"><span class="map-key" aria-hidden="true"></span><span>Схема условная: точки ведут к карточкам, их расположение не отражает места работ.</span></div>
           </div>
 
           <div class="project-cards">
@@ -1004,18 +1015,51 @@
       showProjectPhoto(nextIndex);
     };
 
+    const openProjectPhoto = (link, returnTrigger = link) => {
+      if (typeof photoLightbox.showModal !== 'function') return;
+
+      const gallery = link.closest('.project-gallery');
+      photoGroup = Array.from(gallery?.querySelectorAll('.project-photo-link') ?? [link]);
+      photoIndex = Math.max(0, photoGroup.indexOf(link));
+      photoReturnPoint = capturePagePosition(returnTrigger);
+      lockPageScroll(photoReturnPoint);
+      showProjectPhoto(photoIndex);
+      photoLightbox.showModal();
+    };
+
+    const projectGalleries = Array.from(document.querySelectorAll('.project-gallery'));
+    projectGalleries.forEach((gallery) => {
+      const links = Array.from(gallery.querySelectorAll('.project-photo-link'));
+      if (links.length < 2 || typeof photoLightbox.showModal !== 'function') return;
+
+      const projectName = gallery.closest('.project-card')?.querySelector('.project-copy h3')?.textContent.trim() || 'объекта';
+      const moreLink = document.createElement('a');
+      moreLink.className = 'project-gallery-more';
+      moreLink.href = links[0].href;
+      moreLink.textContent = `Все фото · ${links.length}`;
+      moreLink.setAttribute('aria-label', `Открыть все ${links.length} фото: ${projectName}`);
+      moreLink.addEventListener('click', (event) => {
+        if (typeof photoLightbox.showModal !== 'function') return;
+        event.preventDefault();
+        openProjectPhoto(links[0], moreLink);
+      });
+      gallery.after(moreLink);
+    });
+
+    const projectGalleryMedia = window.matchMedia('(max-width: 760px)');
+    const syncCompactProjectGalleries = () => {
+      projectGalleries.forEach((gallery) => {
+        gallery.classList.toggle('is-compact', projectGalleryMedia.matches && typeof photoLightbox.showModal === 'function');
+      });
+    };
+    syncCompactProjectGalleries();
+    projectGalleryMedia.addEventListener?.('change', syncCompactProjectGalleries);
+
     document.querySelectorAll('.project-photo-link').forEach((link) => {
       link.addEventListener('click', (event) => {
         if (typeof photoLightbox.showModal !== 'function') return;
-
         event.preventDefault();
-        const gallery = link.closest('.project-gallery');
-        photoGroup = Array.from(gallery?.querySelectorAll('.project-photo-link') ?? [link]);
-        photoIndex = Math.max(0, photoGroup.indexOf(link));
-        photoReturnPoint = capturePagePosition(link);
-        lockPageScroll(photoReturnPoint);
-        showProjectPhoto(photoIndex);
-        photoLightbox.showModal();
+        openProjectPhoto(link);
       });
     });
 
