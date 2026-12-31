@@ -5,26 +5,94 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#f3efe7">
   <meta name="description" content="Я печник с 15-летним опытом: строю печи и камины, монтирую дымоходы в Санкт-Петербурге и Ленинградской области. Работаю по договору, даю гарантию.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Печник Владимир — тепло дома, без компромиссов в безопасности">
-  <meta property="og:description" content="Печи, камины и дымоходы. Санкт-Петербург и вся Ленинградская область. 15 лет опыта, договор и гарантия.">
+  <meta property="og:site_name" content="Печник Владимир">
+  <meta property="og:title" content="Печник Владимир — печи, камины и дымоходы | СПб и Ленобласть">
+  <meta property="og:description" content="Я печник с 15-летним опытом: строю печи и камины, монтирую дымоходы в Санкт-Петербурге и Ленинградской области. Работаю по договору, даю гарантию.">
   <meta property="og:url" content="https://pechnikvladimir.ru/">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:image" content="https://pechnikvladimir.ru/assets/social-preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Печь с каменной облицовкой и горящей топкой; печи, камины и дымоходы из моего портфолио">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Печник Владимир — печи, камины и дымоходы | СПб и Ленобласть">
+  <meta name="twitter:description" content="Я печник с 15-летним опытом: строю печи и камины, монтирую дымоходы в Санкт-Петербурге и Ленинградской области. Работаю по договору, даю гарантию.">
+  <meta name="twitter:image" content="https://pechnikvladimir.ru/assets/social-preview.jpg">
+  <meta name="twitter:image:alt" content="Печь с каменной облицовкой и горящей топкой из моего портфолио">
   <link rel="canonical" href="https://pechnikvladimir.ru/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "HomeAndConstructionBusiness",
-      "name": "Печник Владимир",
-      "url": "https://pechnikvladimir.ru/",
-      "telephone": "+79516770984",
-      "description": "Печник с 15-летним опытом. Печи, камины и дымоходы в Санкт-Петербурге и Ленинградской области.",
-      "areaServed": [
-        { "@type": "City", "name": "Санкт-Петербург" },
-        { "@type": "AdministrativeArea", "name": "Ленинградская область" }
-      ],
-      "knowsAbout": ["Печи", "Камины", "Дымоходы"]
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://pechnikvladimir.ru/#website",
+          "url": "https://pechnikvladimir.ru/",
+          "name": "Печник Владимир",
+          "inLanguage": "ru-RU",
+          "publisher": { "@id": "https://pechnikvladimir.ru/#business" }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://pechnikvladimir.ru/#webpage",
+          "url": "https://pechnikvladimir.ru/",
+          "name": "Печник Владимир — печи, камины и дымоходы | СПб и Ленобласть",
+          "description": "Я печник с 15-летним опытом: строю печи и камины, монтирую дымоходы в Санкт-Петербурге и Ленинградской области. Работаю по договору, даю гарантию.",
+          "inLanguage": "ru-RU",
+          "isPartOf": { "@id": "https://pechnikvladimir.ru/#website" },
+          "mainEntity": { "@id": "https://pechnikvladimir.ru/#business" }
+        },
+        {
+          "@type": "HomeAndConstructionBusiness",
+          "@id": "https://pechnikvladimir.ru/#business",
+          "name": "Печник Владимир",
+          "url": "https://pechnikvladimir.ru/",
+          "telephone": "+79516770984",
+          "image": "https://pechnikvladimir.ru/assets/work/object-15-01.webp",
+          "logo": "https://pechnikvladimir.ru/favicon.svg",
+          "description": "Я печник с 15-летним опытом: строю печи и камины, монтирую дымоходы в Санкт-Петербурге и Ленинградской области. Работаю по договору, даю гарантию.",
+          "areaServed": [
+            { "@type": "City", "name": "Санкт-Петербург" },
+            { "@type": "AdministrativeArea", "name": "Ленинградская область" }
+          ],
+          "knowsAbout": ["Печи", "Камины", "Дымоходы"],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Услуги",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Печи",
+                  "description": "Кладка и решения для дома и дачи"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Камины",
+                  "description": "Очаг, который становится частью дома"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Дымоходы",
+                  "description": "Подбор и монтаж с вниманием к безопасности"
+                }
+              }
+            ]
+          }
+        }
+      ]
     }
   </script>
   <title>Печник Владимир — печи, камины и дымоходы | СПб и Ленобласть</title>
@@ -80,9 +148,9 @@
 
       <div class="portrait-wrap">
         <div class="portrait-frame">
-          <img class="portrait-photo" src="assets/work/object-16-02.webp" alt="Чёрная цилиндрическая печь в интерьере">
+          <img class="portrait-photo" src="assets/work/object-15-01.webp" alt="Печь с серо-голубой облицовкой и огнём в топке" width="712" height="882" fetchpriority="high" decoding="async">
           <div class="portrait-label"><span class="label-dot"></span> ФОТО ОБЪЕКТА</div>
-          <div class="portrait-caption"><span>Печь с вертикальным дымоходом</span><small>Фотография выполненного объекта</small></div>
+          <div class="portrait-caption"><span>Печь с каменной облицовкой</span><small>Фото из моего портфолио</small></div>
         </div>
         <div class="experience-stamp"><strong>15</strong><span>ЛЕТ<br>ОПЫТА</span></div>
         <p class="portrait-side-note">ТЕПЛО<br>И<br>БЕЗОПАСНОСТЬ</p>
@@ -148,7 +216,7 @@
       <div class="page-shell">
         <div class="projects-heading">
           <div>
-            <div class="section-kicker"><span class="eyebrow-mark"></span> Наши работы</div>
+            <div class="section-kicker"><span class="eyebrow-mark"></span> Моё портфолио</div>
             <h2>Выполненные<br><em>объекты.</em></h2>
           </div>
           <p>Печи и камины из моего портфолио.</p>
@@ -157,7 +225,7 @@
         <div class="projects-layout">
           <div class="map-card">
             <div class="map-card-top"><span>САНКТ-ПЕТЕРБУРГ И ЛЕНОБЛАСТЬ</span><span class="map-count-pill"><i></i> 20 ОБЪЕКТОВ</span></div>
-            <div class="map-stage" role="group" aria-label="Схема Санкт-Петербурга и Ленинградской области с отметками объектов">
+            <div class="map-stage" role="group" aria-label="Условная схема Санкт-Петербурга и Ленинградской области. Точки ведут к карточкам, но их расположение не соответствует местам выполнения работ.">
               <svg class="region-map" viewBox="0 0 620 440" aria-hidden="true">
                 <rect width="620" height="440" rx="22" fill="#e5ebe2"/>
                 <path d="M0 0h207l19 28-10 20 16 18-25 15-34-7-18 19-34-4-12 21-39 1-17 24L0 130V0Z" fill="#d6e4e2"/>
@@ -195,7 +263,7 @@
               <a class="map-pin project-pin" href="#project-20" style="--pin-x:70%;--pin-y:72%" data-label="Объект 20" aria-label="Перейти к фото объекта 20"><span class="pin-dot" aria-hidden="true">20</span></a>
               <div class="map-compass" aria-hidden="true">С <span>↑</span></div>
             </div>
-            <div class="map-caption"><span class="map-key"></span> Фото объектов на карте</div>
+            <div class="map-caption"><span class="map-key" aria-hidden="true"></span><span>Схема условная: точки ведут к карточкам, их расположение не отражает места работ.</span></div>
           </div>
 
           <div class="project-cards">
@@ -208,19 +276,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 1">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-01-01.webp" aria-label="Открыть фотографию 1 объекта 1">
-                    <img src="assets/work/object-01-01.webp" alt="Объект 1, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-01-01.webp" alt="Объект 1, фото 1: Печь с серой каменной облицовкой и обзорной топочной дверцей." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-01-02.webp" aria-label="Открыть фотографию 2 объекта 1">
-                    <img src="assets/work/object-01-02.webp" alt="Объект 1, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-01-02.webp" alt="Объект 1, фото 2: Печь с серой каменной облицовкой и обзорной топочной дверцей." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-01-03.webp" aria-label="Открыть фотографию 3 объекта 1">
-                    <img src="assets/work/object-01-03.webp" alt="Объект 1, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-01-03.webp" alt="Объект 1, фото 3: Печь с серой каменной облицовкой и обзорной топочной дверцей." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -235,25 +303,25 @@
               <div class="project-gallery" role="group" aria-label="4 фотографии объекта 2">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-02-01.webp" aria-label="Открыть фотографию 1 объекта 2">
-                    <img src="assets/work/object-02-01.webp" alt="Объект 2, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-02-01.webp" alt="Объект 2, фото 1: Светлая цилиндрическая печь с декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-02-02.webp" aria-label="Открыть фотографию 2 объекта 2">
-                    <img src="assets/work/object-02-02.webp" alt="Объект 2, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-02-02.webp" alt="Объект 2, фото 2: Светлая цилиндрическая печь с декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-02-03.webp" aria-label="Открыть фотографию 3 объекта 2">
-                    <img src="assets/work/object-02-03.webp" alt="Объект 2, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-02-03.webp" alt="Объект 2, фото 3: Светлая цилиндрическая печь с декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-02-04.webp" aria-label="Открыть фотографию 4 объекта 2">
-                    <img src="assets/work/object-02-04.webp" alt="Объект 2, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-02-04.webp" alt="Объект 2, фото 4: Светлая цилиндрическая печь с декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
@@ -268,19 +336,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 3">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-03-01.webp" aria-label="Открыть фотографию 1 объекта 3">
-                    <img src="assets/work/object-03-01.webp" alt="Объект 3, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-03-01.webp" alt="Объект 3, фото 1: Высокая печь с серо-зелёной плиткой и верхним дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-03-02.webp" aria-label="Открыть фотографию 2 объекта 3">
-                    <img src="assets/work/object-03-02.webp" alt="Объект 3, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-03-02.webp" alt="Объект 3, фото 2: Высокая печь с серо-зелёной плиткой и верхним дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-03-03.webp" aria-label="Открыть фотографию 3 объекта 3">
-                    <img src="assets/work/object-03-03.webp" alt="Объект 3, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-03-03.webp" alt="Объект 3, фото 3: Высокая печь с серо-зелёной плиткой и верхним дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -295,19 +363,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 4">
                 <figure>
                   <a class="project-photo-link" href="assets/work/round-stove-01.webp" aria-label="Открыть фотографию 1 объекта 4">
-                    <img src="assets/work/round-stove-01.webp" alt="Объект 4, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/round-stove-01.webp" alt="Объект 4, фото 1: Круглая печь с контрастной коричнево-светлой отделкой." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/round-stove-02.webp" aria-label="Открыть фотографию 2 объекта 4">
-                    <img src="assets/work/round-stove-02.webp" alt="Объект 4, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/round-stove-02.webp" alt="Объект 4, фото 2: Круглая печь с контрастной коричнево-светлой отделкой." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/round-stove-03.webp" aria-label="Открыть фотографию 3 объекта 4">
-                    <img src="assets/work/round-stove-03.webp" alt="Объект 4, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/round-stove-03.webp" alt="Объект 4, фото 3: Круглая печь с контрастной коричнево-светлой отделкой." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -322,19 +390,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 5">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-05-01.webp" aria-label="Открыть фотографию 1 объекта 5">
-                    <img src="assets/work/object-05-01.webp" alt="Объект 5, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-05-01.webp" alt="Объект 5, фото 1: Зелёная каменная фактура и светлые акценты по корпусу." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-05-02.webp" aria-label="Открыть фотографию 2 объекта 5">
-                    <img src="assets/work/object-05-02.webp" alt="Объект 5, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-05-02.webp" alt="Объект 5, фото 2: Зелёная каменная фактура и светлые акценты по корпусу." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-05-03.webp" aria-label="Открыть фотографию 3 объекта 5">
-                    <img src="assets/work/object-05-03.webp" alt="Объект 5, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-05-03.webp" alt="Объект 5, фото 3: Зелёная каменная фактура и светлые акценты по корпусу." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -349,19 +417,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 6">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-06-01.webp" aria-label="Открыть фотографию 1 объекта 6">
-                    <img src="assets/work/object-06-01.webp" alt="Объект 6, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-06-01.webp" alt="Объект 6, фото 1: Светлая цилиндрическая печь у панорамного остекления." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-06-02.webp" aria-label="Открыть фотографию 2 объекта 6">
-                    <img src="assets/work/object-06-02.webp" alt="Объект 6, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-06-02.webp" alt="Объект 6, фото 2: Светлая цилиндрическая печь у панорамного остекления." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-06-03.webp" aria-label="Открыть фотографию 3 объекта 6">
-                    <img src="assets/work/object-06-03.webp" alt="Объект 6, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-06-03.webp" alt="Объект 6, фото 3: Светлая цилиндрическая печь у панорамного остекления." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -376,19 +444,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 7">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-07-01.webp" aria-label="Открыть фотографию 1 объекта 7">
-                    <img src="assets/work/object-07-01.webp" alt="Объект 7, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-07-01.webp" alt="Объект 7, фото 1: Тёмная печь с оранжевыми декоративными вставками." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-07-02.webp" aria-label="Открыть фотографию 2 объекта 7">
-                    <img src="assets/work/object-07-02.webp" alt="Объект 7, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-07-02.webp" alt="Объект 7, фото 2: Тёмная печь с оранжевыми декоративными вставками." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-07-03.webp" aria-label="Открыть фотографию 3 объекта 7">
-                    <img src="assets/work/object-07-03.webp" alt="Объект 7, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-07-03.webp" alt="Объект 7, фото 3: Тёмная печь с оранжевыми декоративными вставками." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -403,19 +471,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 8">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-08-01.webp" aria-label="Открыть фотографию 1 объекта 8">
-                    <img src="assets/work/object-08-01.webp" alt="Объект 8, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-08-01.webp" alt="Объект 8, фото 1: Коричневая облицовка с контрастными горизонтальными линиями." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-08-02.webp" aria-label="Открыть фотографию 2 объекта 8">
-                    <img src="assets/work/object-08-02.webp" alt="Объект 8, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-08-02.webp" alt="Объект 8, фото 2: Коричневая облицовка с контрастными горизонтальными линиями." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-08-03.webp" aria-label="Открыть фотографию 3 объекта 8">
-                    <img src="assets/work/object-08-03.webp" alt="Объект 8, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-08-03.webp" alt="Объект 8, фото 3: Коричневая облицовка с контрастными горизонтальными линиями." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -431,19 +499,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 9">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-09-01.webp" aria-label="Открыть фотографию 1 объекта 9">
-                    <img src="assets/work/object-09-01.webp" alt="Объект 9, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-09-01.webp" alt="Объект 9, фото 1: Тёмная облицовка с зелёным каменным рисунком." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-09-02.webp" aria-label="Открыть фотографию 2 объекта 9">
-                    <img src="assets/work/object-09-02.webp" alt="Объект 9, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-09-02.webp" alt="Объект 9, фото 2: Тёмная облицовка с зелёным каменным рисунком." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-09-03.webp" aria-label="Открыть фотографию 3 объекта 9">
-                    <img src="assets/work/object-09-03.webp" alt="Объект 9, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-09-03.webp" alt="Объект 9, фото 3: Тёмная облицовка с зелёным каменным рисунком." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -458,25 +526,25 @@
               <div class="project-gallery" role="group" aria-label="4 фотографии объекта 10">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-10-01.webp" aria-label="Открыть фотографию 1 объекта 10">
-                    <img src="assets/work/object-10-01.webp" alt="Объект 10, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-10-01.webp" alt="Объект 10, фото 1: Светлая высокая печь с золотистыми декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-10-02.webp" aria-label="Открыть фотографию 2 объекта 10">
-                    <img src="assets/work/object-10-02.webp" alt="Объект 10, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-10-02.webp" alt="Объект 10, фото 2: Светлая высокая печь с золотистыми декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-10-03.webp" aria-label="Открыть фотографию 3 объекта 10">
-                    <img src="assets/work/object-10-03.webp" alt="Объект 10, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-10-03.webp" alt="Объект 10, фото 3: Светлая высокая печь с золотистыми декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-10-04.webp" aria-label="Открыть фотографию 4 объекта 10">
-                    <img src="assets/work/object-10-04.webp" alt="Объект 10, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-10-04.webp" alt="Объект 10, фото 4: Светлая высокая печь с золотистыми декоративными поясами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
@@ -491,25 +559,25 @@
               <div class="project-gallery" role="group" aria-label="4 фотографии объекта 11">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-11-01.webp" aria-label="Открыть фотографию 1 объекта 11">
-                    <img src="assets/work/object-11-01.webp" alt="Объект 11, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-11-01.webp" alt="Объект 11, фото 1: Цилиндрическая печь с коричневой плиткой и светлыми акцентами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-11-02.webp" aria-label="Открыть фотографию 2 объекта 11">
-                    <img src="assets/work/object-11-02.webp" alt="Объект 11, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-11-02.webp" alt="Объект 11, фото 2: Цилиндрическая печь с коричневой плиткой и светлыми акцентами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-11-03.webp" aria-label="Открыть фотографию 3 объекта 11">
-                    <img src="assets/work/object-11-03.webp" alt="Объект 11, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-11-03.webp" alt="Объект 11, фото 3: Цилиндрическая печь с коричневой плиткой и светлыми акцентами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-11-04.webp" aria-label="Открыть фотографию 4 объекта 11">
-                    <img src="assets/work/object-11-04.webp" alt="Объект 11, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-11-04.webp" alt="Объект 11, фото 4: Цилиндрическая печь с коричневой плиткой и светлыми акцентами." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
@@ -524,19 +592,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 12">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-12-01.webp" aria-label="Открыть фотографию 1 объекта 12">
-                    <img src="assets/work/object-12-01.webp" alt="Объект 12, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-12-01.webp" alt="Объект 12, фото 1: Тёмная печь с гладким корпусом и высокой трубой." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-12-02.webp" aria-label="Открыть фотографию 2 объекта 12">
-                    <img src="assets/work/object-12-02.webp" alt="Объект 12, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-12-02.webp" alt="Объект 12, фото 2: Тёмная печь с гладким корпусом и высокой трубой." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-12-03.webp" aria-label="Открыть фотографию 3 объекта 12">
-                    <img src="assets/work/object-12-03.webp" alt="Объект 12, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-12-03.webp" alt="Объект 12, фото 3: Тёмная печь с гладким корпусом и высокой трубой." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -551,19 +619,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографии объекта 13">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-13-01.webp" aria-label="Открыть фотографию 1 объекта 13">
-                    <img src="assets/work/object-13-01.webp" alt="Объект 13, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-13-01.webp" alt="Объект 13, фото 1: Серо-бежевая плитка и светлые декоративные элементы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-13-02.webp" aria-label="Открыть фотографию 2 объекта 13">
-                    <img src="assets/work/object-13-02.webp" alt="Объект 13, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-13-02.webp" alt="Объект 13, фото 2: Серо-бежевая плитка и светлые декоративные элементы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-13-03.webp" aria-label="Открыть фотографию 3 объекта 13">
-                    <img src="assets/work/object-13-03.webp" alt="Объект 13, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-13-03.webp" alt="Объект 13, фото 3: Серо-бежевая плитка и светлые декоративные элементы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -578,31 +646,31 @@
               <div class="project-gallery" role="group" aria-label="5 фотографий объекта 14">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-14-01.webp" aria-label="Открыть фотографию 1 объекта 14">
-                    <img src="assets/work/object-14-01.webp" alt="Объект 14, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-14-01.webp" alt="Объект 14, фото 1: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-14-02.webp" aria-label="Открыть фотографию 2 объекта 14">
-                    <img src="assets/work/object-14-02.webp" alt="Объект 14, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-14-02.webp" alt="Объект 14, фото 2: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-14-03.webp" aria-label="Открыть фотографию 3 объекта 14">
-                    <img src="assets/work/object-14-03.webp" alt="Объект 14, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-14-03.webp" alt="Объект 14, фото 3: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-14-04.webp" aria-label="Открыть фотографию 4 объекта 14">
-                    <img src="assets/work/object-14-04.webp" alt="Объект 14, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-14-04.webp" alt="Объект 14, фото 4: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-14-05.webp" aria-label="Открыть фотографию 5 объекта 14">
-                    <img src="assets/work/object-14-05.webp" alt="Объект 14, фотография 5" loading="lazy" decoding="async">
+                    <img src="assets/work/object-14-05.webp" alt="Объект 14, фото 5: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 5</figcaption>
                 </figure>
@@ -617,7 +685,7 @@
               <div class="project-gallery" role="group" aria-label="1 фотография объекта 15">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-15-01.webp" aria-label="Открыть фотографию 1 объекта 15">
-                    <img src="assets/work/object-15-01.webp" alt="Объект 15, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-15-01.webp" alt="Объект 15, фото 1: Серо-голубая облицовка, стеклянная топочная дверца и металлический дымоход; рядом кирпичная кладка и дрова." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
@@ -632,31 +700,31 @@
               <div class="project-gallery" role="group" aria-label="5 фотографий объекта 16">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-16-01.webp" aria-label="Открыть фотографию 1 объекта 16">
-                    <img src="assets/work/object-16-01.webp" alt="Объект 16, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-16-01.webp" alt="Объект 16, фото 1: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-16-02.webp" aria-label="Открыть фотографию 2 объекта 16">
-                    <img src="assets/work/object-16-02.webp" alt="Объект 16, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-16-02.webp" alt="Объект 16, фото 2: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-16-03.webp" aria-label="Открыть фотографию 3 объекта 16">
-                    <img src="assets/work/object-16-03.webp" alt="Объект 16, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-16-03.webp" alt="Объект 16, фото 3: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-16-04.webp" aria-label="Открыть фотографию 4 объекта 16">
-                    <img src="assets/work/object-16-04.webp" alt="Объект 16, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-16-04.webp" alt="Объект 16, фото 4: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-16-05.webp" aria-label="Открыть фотографию 5 объекта 16">
-                    <img src="assets/work/object-16-05.webp" alt="Объект 16, фотография 5" loading="lazy" decoding="async">
+                    <img src="assets/work/object-16-05.webp" alt="Объект 16, фото 5: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 5</figcaption>
                 </figure>
@@ -671,19 +739,19 @@
               <div class="project-gallery" role="group" aria-label="3 фотографий объекта 17">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-17-01.webp" aria-label="Открыть фотографию 1 объекта 17">
-                    <img src="assets/work/object-17-01.webp" alt="Объект 17, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-17-01.webp" alt="Объект 17, фото 1: Серо-голубая печь со светлыми поясами в светлом помещении; на снимках видна топка." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-17-02.webp" aria-label="Открыть фотографию 2 объекта 17">
-                    <img src="assets/work/object-17-02.webp" alt="Объект 17, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-17-02.webp" alt="Объект 17, фото 2: Серо-голубая печь со светлыми поясами в светлом помещении; на снимках видна топка." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-17-03.webp" aria-label="Открыть фотографию 3 объекта 17">
-                    <img src="assets/work/object-17-03.webp" alt="Объект 17, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-17-03.webp" alt="Объект 17, фото 3: Серо-голубая печь со светлыми поясами в светлом помещении; на снимках видна топка." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
@@ -698,25 +766,25 @@
               <div class="project-gallery" role="group" aria-label="4 фотографий объекта 18">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-18-01.webp" aria-label="Открыть фотографию 1 объекта 18">
-                    <img src="assets/work/object-18-01.webp" alt="Объект 18, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-18-01.webp" alt="Объект 18, фото 1: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-18-02.webp" aria-label="Открыть фотографию 2 объекта 18">
-                    <img src="assets/work/object-18-02.webp" alt="Объект 18, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-18-02.webp" alt="Объект 18, фото 2: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-18-03.webp" aria-label="Открыть фотографию 3 объекта 18">
-                    <img src="assets/work/object-18-03.webp" alt="Объект 18, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-18-03.webp" alt="Объект 18, фото 3: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-18-04.webp" aria-label="Открыть фотографию 4 объекта 18">
-                    <img src="assets/work/object-18-04.webp" alt="Объект 18, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-18-04.webp" alt="Объект 18, фото 4: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
@@ -731,13 +799,13 @@
               <div class="project-gallery" role="group" aria-label="2 фотографий объекта 19">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-19-01.webp" aria-label="Открыть фотографию 1 объекта 19">
-                    <img src="assets/work/object-19-01.webp" alt="Объект 19, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-19-01.webp" alt="Объект 19, фото 1: Встроенная угловая печь с тёмной облицовкой в светлом помещении." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-19-02.webp" aria-label="Открыть фотографию 2 объекта 19">
-                    <img src="assets/work/object-19-02.webp" alt="Объект 19, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-19-02.webp" alt="Объект 19, фото 2: Встроенная угловая печь с тёмной облицовкой в светлом помещении." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
@@ -752,31 +820,31 @@
               <div class="project-gallery" role="group" aria-label="5 фотографий объекта 20">
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-20-01.webp" aria-label="Открыть фотографию 1 объекта 20">
-                    <img src="assets/work/object-20-01.webp" alt="Объект 20, фотография 1" loading="lazy" decoding="async">
+                    <img src="assets/work/object-20-01.webp" alt="Объект 20, фото 1: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 1</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-20-02.webp" aria-label="Открыть фотографию 2 объекта 20">
-                    <img src="assets/work/object-20-02.webp" alt="Объект 20, фотография 2" loading="lazy" decoding="async">
+                    <img src="assets/work/object-20-02.webp" alt="Объект 20, фото 2: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 2</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-20-03.webp" aria-label="Открыть фотографию 3 объекта 20">
-                    <img src="assets/work/object-20-03.webp" alt="Объект 20, фотография 3" loading="lazy" decoding="async">
+                    <img src="assets/work/object-20-03.webp" alt="Объект 20, фото 3: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 3</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-20-04.webp" aria-label="Открыть фотографию 4 объекта 20">
-                    <img src="assets/work/object-20-04.webp" alt="Объект 20, фотография 4" loading="lazy" decoding="async">
+                    <img src="assets/work/object-20-04.webp" alt="Объект 20, фото 4: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 4</figcaption>
                 </figure>
                 <figure>
                   <a class="project-photo-link" href="assets/work/object-20-05.webp" aria-label="Открыть фотографию 5 объекта 20">
-                    <img src="assets/work/object-20-05.webp" alt="Объект 20, фотография 5" loading="lazy" decoding="async">
+                    <img src="assets/work/object-20-05.webp" alt="Объект 20, фото 5: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы." loading="lazy" decoding="async">
                   </a>
                   <figcaption>Фото 5</figcaption>
                 </figure>
@@ -1004,18 +1072,51 @@
       showProjectPhoto(nextIndex);
     };
 
+    const openProjectPhoto = (link, returnTrigger = link) => {
+      if (typeof photoLightbox.showModal !== 'function') return;
+
+      const gallery = link.closest('.project-gallery');
+      photoGroup = Array.from(gallery?.querySelectorAll('.project-photo-link') ?? [link]);
+      photoIndex = Math.max(0, photoGroup.indexOf(link));
+      photoReturnPoint = capturePagePosition(returnTrigger);
+      lockPageScroll(photoReturnPoint);
+      showProjectPhoto(photoIndex);
+      photoLightbox.showModal();
+    };
+
+    const projectGalleries = Array.from(document.querySelectorAll('.project-gallery'));
+    projectGalleries.forEach((gallery) => {
+      const links = Array.from(gallery.querySelectorAll('.project-photo-link'));
+      if (links.length < 2 || typeof photoLightbox.showModal !== 'function') return;
+
+      const projectName = gallery.closest('.project-card')?.querySelector('.project-copy h3')?.textContent.trim() || 'объекта';
+      const moreLink = document.createElement('a');
+      moreLink.className = 'project-gallery-more';
+      moreLink.href = links[0].href;
+      moreLink.textContent = `Все фото · ${links.length}`;
+      moreLink.setAttribute('aria-label', `Открыть все ${links.length} фото: ${projectName}`);
+      moreLink.addEventListener('click', (event) => {
+        if (typeof photoLightbox.showModal !== 'function') return;
+        event.preventDefault();
+        openProjectPhoto(links[0], moreLink);
+      });
+      gallery.after(moreLink);
+    });
+
+    const projectGalleryMedia = window.matchMedia('(max-width: 760px)');
+    const syncCompactProjectGalleries = () => {
+      projectGalleries.forEach((gallery) => {
+        gallery.classList.toggle('is-compact', projectGalleryMedia.matches && typeof photoLightbox.showModal === 'function');
+      });
+    };
+    syncCompactProjectGalleries();
+    projectGalleryMedia.addEventListener?.('change', syncCompactProjectGalleries);
+
     document.querySelectorAll('.project-photo-link').forEach((link) => {
       link.addEventListener('click', (event) => {
         if (typeof photoLightbox.showModal !== 'function') return;
-
         event.preventDefault();
-        const gallery = link.closest('.project-gallery');
-        photoGroup = Array.from(gallery?.querySelectorAll('.project-photo-link') ?? [link]);
-        photoIndex = Math.max(0, photoGroup.indexOf(link));
-        photoReturnPoint = capturePagePosition(link);
-        lockPageScroll(photoReturnPoint);
-        showProjectPhoto(photoIndex);
-        photoLightbox.showModal();
+        openProjectPhoto(link);
       });
     });
 

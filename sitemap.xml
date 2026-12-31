@@ -1,9 +1,275 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://pechnikvladimir.ru/</loc>
     <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-01-01.webp</image:loc>
+      <image:caption>Объект 1, фото 1: Печь с серой каменной облицовкой и обзорной топочной дверцей.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-01-02.webp</image:loc>
+      <image:caption>Объект 1, фото 2: Печь с серой каменной облицовкой и обзорной топочной дверцей.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-01-03.webp</image:loc>
+      <image:caption>Объект 1, фото 3: Печь с серой каменной облицовкой и обзорной топочной дверцей.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-02-01.webp</image:loc>
+      <image:caption>Объект 2, фото 1: Светлая цилиндрическая печь с декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-02-02.webp</image:loc>
+      <image:caption>Объект 2, фото 2: Светлая цилиндрическая печь с декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-02-03.webp</image:loc>
+      <image:caption>Объект 2, фото 3: Светлая цилиндрическая печь с декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-02-04.webp</image:loc>
+      <image:caption>Объект 2, фото 4: Светлая цилиндрическая печь с декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-03-01.webp</image:loc>
+      <image:caption>Объект 3, фото 1: Высокая печь с серо-зелёной плиткой и верхним дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-03-02.webp</image:loc>
+      <image:caption>Объект 3, фото 2: Высокая печь с серо-зелёной плиткой и верхним дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-03-03.webp</image:loc>
+      <image:caption>Объект 3, фото 3: Высокая печь с серо-зелёной плиткой и верхним дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/round-stove-01.webp</image:loc>
+      <image:caption>Объект 4, фото 1: Круглая печь с контрастной коричнево-светлой отделкой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/round-stove-02.webp</image:loc>
+      <image:caption>Объект 4, фото 2: Круглая печь с контрастной коричнево-светлой отделкой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/round-stove-03.webp</image:loc>
+      <image:caption>Объект 4, фото 3: Круглая печь с контрастной коричнево-светлой отделкой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-05-01.webp</image:loc>
+      <image:caption>Объект 5, фото 1: Зелёная каменная фактура и светлые акценты по корпусу.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-05-02.webp</image:loc>
+      <image:caption>Объект 5, фото 2: Зелёная каменная фактура и светлые акценты по корпусу.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-05-03.webp</image:loc>
+      <image:caption>Объект 5, фото 3: Зелёная каменная фактура и светлые акценты по корпусу.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-06-01.webp</image:loc>
+      <image:caption>Объект 6, фото 1: Светлая цилиндрическая печь у панорамного остекления.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-06-02.webp</image:loc>
+      <image:caption>Объект 6, фото 2: Светлая цилиндрическая печь у панорамного остекления.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-06-03.webp</image:loc>
+      <image:caption>Объект 6, фото 3: Светлая цилиндрическая печь у панорамного остекления.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-07-01.webp</image:loc>
+      <image:caption>Объект 7, фото 1: Тёмная печь с оранжевыми декоративными вставками.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-07-02.webp</image:loc>
+      <image:caption>Объект 7, фото 2: Тёмная печь с оранжевыми декоративными вставками.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-07-03.webp</image:loc>
+      <image:caption>Объект 7, фото 3: Тёмная печь с оранжевыми декоративными вставками.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-08-01.webp</image:loc>
+      <image:caption>Объект 8, фото 1: Коричневая облицовка с контрастными горизонтальными линиями.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-08-02.webp</image:loc>
+      <image:caption>Объект 8, фото 2: Коричневая облицовка с контрастными горизонтальными линиями.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-08-03.webp</image:loc>
+      <image:caption>Объект 8, фото 3: Коричневая облицовка с контрастными горизонтальными линиями.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-09-01.webp</image:loc>
+      <image:caption>Объект 9, фото 1: Тёмная облицовка с зелёным каменным рисунком.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-09-02.webp</image:loc>
+      <image:caption>Объект 9, фото 2: Тёмная облицовка с зелёным каменным рисунком.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-09-03.webp</image:loc>
+      <image:caption>Объект 9, фото 3: Тёмная облицовка с зелёным каменным рисунком.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-10-01.webp</image:loc>
+      <image:caption>Объект 10, фото 1: Светлая высокая печь с золотистыми декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-10-02.webp</image:loc>
+      <image:caption>Объект 10, фото 2: Светлая высокая печь с золотистыми декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-10-03.webp</image:loc>
+      <image:caption>Объект 10, фото 3: Светлая высокая печь с золотистыми декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-10-04.webp</image:loc>
+      <image:caption>Объект 10, фото 4: Светлая высокая печь с золотистыми декоративными поясами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-11-01.webp</image:loc>
+      <image:caption>Объект 11, фото 1: Цилиндрическая печь с коричневой плиткой и светлыми акцентами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-11-02.webp</image:loc>
+      <image:caption>Объект 11, фото 2: Цилиндрическая печь с коричневой плиткой и светлыми акцентами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-11-03.webp</image:loc>
+      <image:caption>Объект 11, фото 3: Цилиндрическая печь с коричневой плиткой и светлыми акцентами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-11-04.webp</image:loc>
+      <image:caption>Объект 11, фото 4: Цилиндрическая печь с коричневой плиткой и светлыми акцентами.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-12-01.webp</image:loc>
+      <image:caption>Объект 12, фото 1: Тёмная печь с гладким корпусом и высокой трубой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-12-02.webp</image:loc>
+      <image:caption>Объект 12, фото 2: Тёмная печь с гладким корпусом и высокой трубой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-12-03.webp</image:loc>
+      <image:caption>Объект 12, фото 3: Тёмная печь с гладким корпусом и высокой трубой.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-13-01.webp</image:loc>
+      <image:caption>Объект 13, фото 1: Серо-бежевая плитка и светлые декоративные элементы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-13-02.webp</image:loc>
+      <image:caption>Объект 13, фото 2: Серо-бежевая плитка и светлые декоративные элементы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-13-03.webp</image:loc>
+      <image:caption>Объект 13, фото 3: Серо-бежевая плитка и светлые декоративные элементы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-14-01.webp</image:loc>
+      <image:caption>Объект 14, фото 1: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-14-02.webp</image:loc>
+      <image:caption>Объект 14, фото 2: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-14-03.webp</image:loc>
+      <image:caption>Объект 14, фото 3: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-14-04.webp</image:loc>
+      <image:caption>Объект 14, фото 4: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-14-05.webp</image:loc>
+      <image:caption>Объект 14, фото 5: Цилиндрическая печь тёмно-коричневого цвета со светлыми ажурными поясами и дымоходом.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-15-01.webp</image:loc>
+      <image:caption>Объект 15, фото 1: Серо-голубая облицовка, стеклянная топочная дверца и металлический дымоход; рядом кирпичная кладка и дрова.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-16-01.webp</image:loc>
+      <image:caption>Объект 16, фото 1: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-16-02.webp</image:loc>
+      <image:caption>Объект 16, фото 2: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-16-03.webp</image:loc>
+      <image:caption>Объект 16, фото 3: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-16-04.webp</image:loc>
+      <image:caption>Объект 16, фото 4: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-16-05.webp</image:loc>
+      <image:caption>Объект 16, фото 5: Тёмная цилиндрическая печь с вертикальным дымоходом; серия показывает печь в комнате и крупный план топочной дверцы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-17-01.webp</image:loc>
+      <image:caption>Объект 17, фото 1: Серо-голубая печь со светлыми поясами в светлом помещении; на снимках видна топка.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-17-02.webp</image:loc>
+      <image:caption>Объект 17, фото 2: Серо-голубая печь со светлыми поясами в светлом помещении; на снимках видна топка.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-17-03.webp</image:loc>
+      <image:caption>Объект 17, фото 3: Серо-голубая печь со светлыми поясами в светлом помещении; на снимках видна топка.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-18-01.webp</image:loc>
+      <image:caption>Объект 18, фото 1: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-18-02.webp</image:loc>
+      <image:caption>Объект 18, фото 2: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-18-03.webp</image:loc>
+      <image:caption>Объект 18, фото 3: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-18-04.webp</image:loc>
+      <image:caption>Объект 18, фото 4: Цилиндрическая тёмная печь с тонкими светлыми поясами и дымоходом; показаны разные ракурсы установки.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-19-01.webp</image:loc>
+      <image:caption>Объект 19, фото 1: Встроенная угловая печь с тёмной облицовкой в светлом помещении.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-19-02.webp</image:loc>
+      <image:caption>Объект 19, фото 2: Встроенная угловая печь с тёмной облицовкой в светлом помещении.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-20-01.webp</image:loc>
+      <image:caption>Объект 20, фото 1: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-20-02.webp</image:loc>
+      <image:caption>Объект 20, фото 2: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-20-03.webp</image:loc>
+      <image:caption>Объект 20, фото 3: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-20-04.webp</image:loc>
+      <image:caption>Объект 20, фото 4: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://pechnikvladimir.ru/assets/work/object-20-05.webp</image:loc>
+      <image:caption>Объект 20, фото 5: Выходы дымоходов на скатной кровле и кирпичный дымоход; есть общие и крупные планы.</image:caption>
+    </image:image>
   </url>
 </urlset>
