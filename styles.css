@@ -129,8 +129,8 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
 .projects-layout { align-items: start; display: grid; gap: 22px; grid-template-columns: minmax(300px, .9fr) minmax(0, 1.1fr); }
 .map-card { background: #e8ebe2; border: 1px solid #d9ded3; border-radius: 6px; overflow: hidden; position: sticky; top: 102px; }
 .map-card-top { align-items: center; color: #777d70; display: flex; font-size: 8px; font-weight: 750; justify-content: space-between; letter-spacing: .13em; padding: 17px 17px 0; }
-.demo-pill { align-items: center; background: #f4f1e9; border-radius: 99px; color: #8d7160; display: inline-flex; font-size: 7px; gap: 6px; letter-spacing: .09em; padding: 7px 9px; }
-.demo-pill i { background: var(--clay); border-radius: 50%; height: 5px; width: 5px; }
+.map-count-pill { align-items: center; background: #f4f1e9; border-radius: 99px; color: #8d7160; display: inline-flex; font-size: 7px; gap: 6px; letter-spacing: .09em; padding: 7px 9px; }
+.map-count-pill i { background: var(--clay); border-radius: 50%; height: 5px; width: 5px; }
 .map-stage { aspect-ratio: 1.32 / 1; margin: 9px 10px 0; overflow: hidden; position: relative; }
 .region-map { height: 100%; width: 100%; }
 .map-pin { align-items: center; color: #3b4239; display: flex; font-size: 8px; font-weight: 750; position: absolute; text-shadow: 0 1px 0 #fffdf8; transform: translate(-50%, -50%); transition: transform .18s ease; z-index: 2; }
@@ -175,7 +175,7 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
 .video-card { background: var(--white); border: 1px solid #e1dbd0; border-radius: 5px; min-width: 0; overflow: hidden; }
 .video-frame { aspect-ratio: 4 / 5; background: #242821; overflow: hidden; position: relative; }
 .video-launcher { align-items: center; display: flex; inset: 0; justify-content: center; overflow: hidden; position: absolute; }
-.video-launcher img { background: #181b18; display: block; height: 100%; max-width: 100%; object-fit: contain; width: auto; }
+.video-launcher img { background: #181b18; display: block; height: 100%; max-width: 100%; object-fit: contain; object-position: center; width: 100%; }
 .video-launcher::after { background: linear-gradient(180deg, rgb(24 27 23 / 12%), transparent 38%, rgb(24 27 23 / 58%)); content: ''; inset: 0; pointer-events: none; position: absolute; }
 .video-launcher:focus-visible { outline-offset: -6px; }
 .video-launch-play { align-items: center; background: rgb(37 41 35 / 88%); border: 1px solid rgb(255 253 248 / 72%); border-radius: 50%; color: #fff; display: flex; height: 68px; justify-content: center; left: 50%; position: absolute; top: 50%; transform: translate(-50%, -50%); transition: background .2s ease, transform .2s ease; width: 68px; z-index: 1; }
@@ -221,7 +221,6 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
 .brand-footer .brand-copy > span { font-size: 7px; }
 .site-footer p { font-size: 9px; line-height: 1.65; margin: 0; }
 .footer-phone { color: var(--ink); font-size: 12px; font-weight: 700; justify-self: end; }
-.footer-note { color: #96968d; font-size: 8px; grid-column: 1 / -1; }
 .mobile-call-bar { display: none; }
 
 @media (max-width: 980px) {
@@ -295,7 +294,7 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
   .projects-layout { display: flex; flex-direction: column; gap: 13px; }
   .map-card { position: static; width: 100%; }
   .map-card-top { align-items: flex-start; font-size: 7px; gap: 8px; padding: 12px 12px 0; }
-  .demo-pill { font-size: 6px; white-space: nowrap; }
+  .map-count-pill { font-size: 6px; white-space: nowrap; }
   .map-stage { aspect-ratio: 1.15 / 1; margin: 8px 5px 0; }
   .map-pin { font-size: 7px; }
   .pin-dot { height: 14px; width: 14px; }
@@ -333,7 +332,6 @@ h1 em, h2 em { color: var(--clay); font-style: italic; }
   .site-footer { align-items: start; gap: 16px 8px; grid-template-columns: 1fr auto; padding-bottom: 92px; padding-top: 22px; }
   .site-footer p { font-size: 8px; grid-column: 1; grid-row: 2; }
   .footer-phone { align-self: center; font-size: 10px; grid-column: 2; grid-row: 1; }
-  .footer-note { font-size: 7px; grid-column: 1 / -1; }
   .mobile-call-bar { align-items: center; background: var(--clay); border-radius: 5px; bottom: max(11px, env(safe-area-inset-bottom)); box-shadow: 0 5px 20px rgb(31 33 28 / 25%); color: var(--white); display: flex; font-size: 12px; font-weight: 750; gap: 10px; justify-content: center; left: 14px; min-height: 52px; padding: 0 12px; position: fixed; right: 14px; z-index: 30; }
   .mobile-call-bar svg { height: 17px; width: 17px; }
 }
