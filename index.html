@@ -856,11 +856,18 @@
     Позвонить мне · +7 951 677-09-84
   </a>
 
-  <dialog class="photo-lightbox" id="photo-lightbox" aria-label="Просмотр фотографии">
-    <button class="photo-lightbox-close" type="button" aria-label="Закрыть фотографию">
+  <dialog class="photo-lightbox" id="photo-lightbox" aria-label="Просмотр фотографий объекта">
+    <button class="photo-lightbox-close" type="button" aria-label="Закрыть просмотр фотографий">
       <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
-    <img class="photo-lightbox-image" alt="">
+    <button class="photo-lightbox-nav photo-lightbox-prev" type="button" aria-label="Предыдущее фото" disabled hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m12.5 4.5-5.5 5.5 5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <img class="photo-lightbox-image" alt="" draggable="false">
+    <button class="photo-lightbox-nav photo-lightbox-next" type="button" aria-label="Следующее фото" disabled hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <p class="photo-lightbox-counter" aria-live="polite" hidden></p>
     <p class="photo-lightbox-caption"></p>
   </dialog>
 
@@ -949,28 +956,100 @@
 
     let photoReturnPoint = null;
     let videoReturnPoint = null;
+    let photoGroup = [];
+    let photoIndex = 0;
+    let photoTouchStart = null;
     const photoLightbox = document.querySelector('#photo-lightbox');
     const enlargedPhoto = photoLightbox.querySelector('.photo-lightbox-image');
     const photoCaption = photoLightbox.querySelector('.photo-lightbox-caption');
+    const photoCounter = photoLightbox.querySelector('.photo-lightbox-counter');
     const closePhotoLightbox = photoLightbox.querySelector('.photo-lightbox-close');
+    const previousPhotoButton = photoLightbox.querySelector('.photo-lightbox-prev');
+    const nextPhotoButton = photoLightbox.querySelector('.photo-lightbox-next');
+
+    const showProjectPhoto = (index) => {
+      if (!photoGroup.length) return;
+
+      photoIndex = Math.max(0, Math.min(index, photoGroup.length - 1));
+      const link = photoGroup[photoIndex];
+      const thumbnail = link.querySelector('img');
+      const projectName = link.closest('.project-card')?.querySelector('.project-copy h3')?.textContent.trim() || '';
+      const photoNumber = link.closest('figure')?.querySelector('figcaption')?.textContent.trim() || `Фото ${photoIndex + 1}`;
+      const projectNumber = projectName.match(/\d+/)?.[0];
+      const projectLabel = projectNumber ? ` объекта ${projectNumber}` : '';
+
+      enlargedPhoto.src = link.href;
+      enlargedPhoto.alt = thumbnail?.alt || '';
+      photoCaption.textContent = [projectName, photoNumber].filter(Boolean).join(' · ');
+      photoCounter.textContent = `${photoIndex + 1} из ${photoGroup.length}`;
+      photoCounter.hidden = photoGroup.length <= 1;
+      previousPhotoButton.hidden = photoGroup.length <= 1;
+      nextPhotoButton.hidden = photoGroup.length <= 1;
+      previousPhotoButton.disabled = photoIndex === 0;
+      nextPhotoButton.disabled = photoIndex === photoGroup.length - 1;
+      previousPhotoButton.setAttribute('aria-label', `Предыдущее фото${projectLabel}`);
+      nextPhotoButton.setAttribute('aria-label', `Следующее фото${projectLabel}`);
+
+      [photoIndex - 1, photoIndex + 1].forEach((neighborIndex) => {
+        const neighbor = photoGroup[neighborIndex];
+        if (!neighbor) return;
+        const preloadImage = new window.Image();
+        preloadImage.src = neighbor.href;
+      });
+    };
+
+    const changeProjectPhoto = (direction) => {
+      const nextIndex = photoIndex + direction;
+      if (nextIndex < 0 || nextIndex >= photoGroup.length) return;
+      showProjectPhoto(nextIndex);
+    };
 
     document.querySelectorAll('.project-photo-link').forEach((link) => {
       link.addEventListener('click', (event) => {
         if (typeof photoLightbox.showModal !== 'function') return;
 
         event.preventDefault();
+        const gallery = link.closest('.project-gallery');
+        photoGroup = Array.from(gallery?.querySelectorAll('.project-photo-link') ?? [link]);
+        photoIndex = Math.max(0, photoGroup.indexOf(link));
         photoReturnPoint = capturePagePosition(link);
         lockPageScroll(photoReturnPoint);
-        const thumbnail = link.querySelector('img');
-        const projectName = link.closest('.project-card')?.querySelector('.project-copy h3')?.textContent.trim();
-        const photoNumber = link.closest('figure')?.querySelector('figcaption')?.textContent.trim();
-
-        enlargedPhoto.src = link.href;
-        enlargedPhoto.alt = thumbnail?.alt || '';
-        photoCaption.textContent = [projectName, photoNumber].filter(Boolean).join(' · ');
+        showProjectPhoto(photoIndex);
         photoLightbox.showModal();
       });
     });
+
+    previousPhotoButton.addEventListener('click', () => changeProjectPhoto(-1));
+    nextPhotoButton.addEventListener('click', () => changeProjectPhoto(1));
+    photoLightbox.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft' && photoIndex > 0) {
+        event.preventDefault();
+        changeProjectPhoto(-1);
+      } else if (event.key === 'ArrowRight' && photoIndex < photoGroup.length - 1) {
+        event.preventDefault();
+        changeProjectPhoto(1);
+      }
+    });
+
+    enlargedPhoto.addEventListener('touchstart', (event) => {
+      if (event.touches.length !== 1) {
+        photoTouchStart = null;
+        return;
+      }
+      const touch = event.touches[0];
+      photoTouchStart = { x: touch.clientX, y: touch.clientY };
+    }, { passive: true });
+    enlargedPhoto.addEventListener('touchend', (event) => {
+      if (!photoTouchStart || !event.changedTouches.length) return;
+      const touch = event.changedTouches[0];
+      const deltaX = touch.clientX - photoTouchStart.x;
+      const deltaY = touch.clientY - photoTouchStart.y;
+      photoTouchStart = null;
+      if (Math.abs(deltaX) > 48 && Math.abs(deltaX) > Math.abs(deltaY) * 1.2) {
+        changeProjectPhoto(deltaX < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+    enlargedPhoto.addEventListener('touchcancel', () => { photoTouchStart = null; }, { passive: true });
 
     closePhotoLightbox.addEventListener('click', () => photoLightbox.close());
     photoLightbox.addEventListener('click', (event) => {
@@ -978,7 +1057,19 @@
     });
     photoLightbox.addEventListener('close', () => {
       enlargedPhoto.removeAttribute('src');
+      enlargedPhoto.alt = '';
       photoCaption.textContent = '';
+      photoCounter.textContent = '';
+      photoCounter.hidden = true;
+      previousPhotoButton.hidden = true;
+      nextPhotoButton.hidden = true;
+      previousPhotoButton.disabled = true;
+      nextPhotoButton.disabled = true;
+      previousPhotoButton.setAttribute('aria-label', 'Предыдущее фото');
+      nextPhotoButton.setAttribute('aria-label', 'Следующее фото');
+      photoGroup = [];
+      photoIndex = 0;
+      photoTouchStart = null;
       const returnPoint = photoReturnPoint;
       photoReturnPoint = null;
       restorePagePosition(returnPoint);
