@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="864" viewBox="0 0 480 864">
+  <rect width="480" height="864" fill="#292d27"/>
+  <rect x="34" y="150" width="412" height="564" rx="8" fill="none" stroke="#52584e" stroke-width="1"/>
+  <g transform="translate(200 224) scale(1.82)" fill="none" stroke="#d49370" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M11 34V17h22v17M15 17V9h14v8M7 34h30" stroke-width="1.8"/>
+    <path d="M19 31c-2.7-3.8 1.1-5.6 1.2-9.3 3.1 2.3 5.5 5.3 4.1 9.2a3.7 3.7 0 0 1-7.1.1Z" fill="#d49370" stroke="none"/>
+  </g>
+  <text x="240" y="365" fill="#fffdf8" font-family="DejaVu Sans, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="2.2" text-anchor="middle">ВЛАДИМИР</text>
+  <text x="240" y="399" fill="#d49370" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="4" text-anchor="middle">ПЕЧНИК</text>
+  <rect x="210" y="438" width="60" height="4" rx="2" fill="#687363"/>
+  <text x="240" y="495" fill="#d7d5ca" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="500" letter-spacing="1.2" text-anchor="middle">ПЕЧИ · КАМИНЫ · ДЫМОХОДЫ</text>
+  <text x="240" y="585" fill="#fffdf8" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" font-weight="500" text-anchor="middle">pechnikvladimir.ru</text>
+</svg>
